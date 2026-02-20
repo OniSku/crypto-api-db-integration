@@ -1,0 +1,17 @@
+# Окружение
+.env
+.venv/
+env/
+venv/
+
+# Python кэш
+**/__pycache__/
+*.py[cod]
+
+# Логи и база
+*.log
+*.sqlite
+
+# IDE
+.idea/
+.vscode/

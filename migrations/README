@@ -1,0 +1,67 @@
+Crypto Price Tracker (Python API & Database Integration)
+Асинхронный сервис на Python для автоматического сбора и хранения рыночных данных криптовалют в режиме реального времени.
+
+🚀 Основные возможности
+Автоматический сбор данных: Интеграция с CoinGecko API для получения актуальных курсов.
+
+
+Асинхронная архитектура: Использование aiohttp и SQLAlchemy (asyncio) для высокой производительности. 
+
+Надежное хранение: База данных PostgreSQL с использованием типа Numeric для максимальной точности финансовых данных.
+
+Управление миграциями: Полная поддержка Alembic для версионирования схемы БД.
+
+
+Планировщик задач: Автоматическое обновление данных каждую минуту через APScheduler. 
+
+🛠 Технологический стек
+Язык: Python 3.12+
+
+БД: PostgreSQL
+
+
+ORM: SQLAlchemy 2.0 (Async) 
+
+Миграции: Alembic
+
+
+Валидация: Pydantic v2 
+
+
+Библиотеки: aiohttp, APScheduler, python-dotenv 
+
+📦 Установка и запуск
+Клонируйте репозиторий:
+
+Bash
+git clone https://github.com/your-username/crypto-tracker.git
+cd crypto-tracker
+Настройте окружение:
+Создайте файл .env в корне проекта и добавьте строку подключения к БД:
+
+Ini, TOML
+DATABASE_URL=postgresql+asyncpg://user:password@localhost:5432/crypto_db
+Установите зависимости:
+
+Bash
+pip install -r requirements.txt
+``` 
+
+Примените миграции:
+
+Bash
+alembic upgrade head
+Запустите сервис:
+
+Bash
+python -m src.main
+📊 Структура базы данных
+Сервис использует таблицу crypto_prices со следующими полями:
+
+id: Первичный ключ (Integer)
+
+symbol: Тикер монеты (String, Indexed)
+
+price_usd: Цена в USD (Numeric 18,8)
+
+timestamp: Время получения данных (DateTime с поддержкой часовых поясов)
