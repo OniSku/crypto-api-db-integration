@@ -124,3 +124,5 @@ Valid coin IDs can be found via `GET https://api.coingecko.com/api/v3/coins/list
 ---
 
 > ⚠️ **Disclaimer**: This repository serves as a code showcase for demonstration purposes. It does not contain a fully runnable production environment or all proprietary backend dependencies.
+
+> **NDA Notice**: The source code in this repository is a sanitized showcase version. The complete implementation, business logic, and client-specific configurations are proprietary and covered by a non-disclosure agreement.
